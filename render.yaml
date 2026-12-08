@@ -2,14 +2,10 @@ services:
   - type: web
     name: medicine-check-backend
     runtime: python
-    plan: starter
+    plan: free
     buildCommand: cd backend && pip install -r requirements.txt
     startCommand: cd backend && uvicorn app.main:app --host 0.0.0.0 --port $PORT
     healthCheckPath: /api/health
-    disk:
-      name: medicine-check-uploads
-      mountPath: /var/data/uploads
-      sizeGB: 5
     envVars:
       - key: ENVIRONMENT
         value: production
@@ -47,6 +43,6 @@ services:
 
 databases:
   - name: medicine-check-db
-    plan: basic-256mb
+    plan: free
     databaseName: medicine_check
     user: medicine_check_user
