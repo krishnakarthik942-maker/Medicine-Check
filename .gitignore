@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+*.db
+*.sqlite3
+uploads/
+.env
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets & local env
+.env
+*.env.local
+
+# Local SQLite database & backups
+backend/medicine_check.db
+*.db
+*.bak
+
+# Uploaded evidence & private files
+backend/uploads/
+uploads/
+
+# Environments, dependencies, caches & builds
+.venv/
+venv/
+node_modules/
+frontend/dist/
+__pycache__/
+.pytest_cache/
