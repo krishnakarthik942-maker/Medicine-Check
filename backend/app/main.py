@@ -58,6 +58,17 @@ app.include_router(admin.router)
 app.include_router(prescription.router)
 
 
+@app.get("/", tags=["Health"])
+def root():
+    return {
+        "status": "healthy",
+        "app": settings.APP_NAME,
+        "docs": "/docs",
+        "health": "/api/health",
+    }
+
+
+@app.get("/health", tags=["Health"])
 @app.get("/api/health", tags=["Health"])
 def health_check():
     return {
