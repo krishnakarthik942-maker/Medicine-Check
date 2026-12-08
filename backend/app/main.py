@@ -1,7 +1,8 @@
 from contextlib import asynccontextmanager
 from pathlib import Path
-from fastapi import FastAPI
+from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
+from sqlalchemy import text
 from app.config import get_settings
 from app.database import Base, engine, SessionLocal
 from app.models.medicine import Medicine
@@ -76,3 +77,19 @@ def health_check():
         "app": settings.APP_NAME,
         "environment": settings.ENVIRONMENT,
     }
+
+
+@app.get("/health/ready", tags=["Health"])
+def readiness_check():
+    db = SessionLocal()
+    try:
+        db.execute(text("SELECT 1"))
+        return {
+            "status": "ready",
+            "database": "connected",
+            "app": settings.APP_NAME,
+        }
+    except Exception:
+        raise HTTPException(status_code=503, detail="Database unavailable")
+    finally:
+        db.close()
