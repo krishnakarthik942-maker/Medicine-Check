@@ -123,22 +123,22 @@ export default function PrescriptionMatchPage() {
     SAME: {
       box: 'bg-emerald-50 dark:bg-emerald-950/40 border-emerald-300 dark:border-emerald-800 text-emerald-900 dark:text-emerald-200',
       icon: CheckCircle2,
-      label: 'SAME — Medicine details match the available prescription evidence.',
+      label: 'MATCHED — Medicine details match the available prescription evidence.',
     },
     DIFFERENT: {
       box: 'bg-red-50 dark:bg-red-950/40 border-red-300 dark:border-red-800 text-red-900 dark:text-red-200',
       icon: AlertTriangle,
-      label: 'DIFFERENT — A confirmed relevant difference was found.',
+      label: 'NOT MATCHED — A confirmed relevant difference was found.',
     },
     NOT_MATCHED: {
       box: 'bg-red-50 dark:bg-red-950/40 border-red-300 dark:border-red-800 text-red-900 dark:text-red-200',
       icon: AlertTriangle,
-      label: 'NOT_MATCHED — The identified package medicine does not match the prescription.',
+      label: 'NOT MATCHED — The identified package medicine does not match the prescription.',
     },
     INSUFFICIENT_INFORMATION: {
       box: 'bg-amber-50 dark:bg-amber-950/40 border-amber-300 dark:border-amber-800 text-amber-900 dark:text-amber-200',
       icon: HelpCircle,
-      label: 'INSUFFICIENT_INFORMATION — More readable information or professional review is required.',
+      label: 'UNVERIFIED — More readable information or professional review is required.',
     },
     'MATCHES PRESCRIPTION DETAILS': {
       box: 'bg-emerald-50 dark:bg-emerald-950/40 border-emerald-300 dark:border-emerald-800 text-emerald-900 dark:text-emerald-200',
