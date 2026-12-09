@@ -14,7 +14,7 @@ class Settings(BaseSettings):
     ADMIN_DEFAULT_PASSWORD: str = "ChangeMeInProduction123!"
 
     DATABASE_URL: str = "sqlite:///./medicine_check.db"
-    CORS_ORIGINS: str = "http://localhost:5173,http://127.0.0.1:5173,http://localhost:5175,http://127.0.0.1:5175"
+    CORS_ORIGINS: str = "http://localhost:5173,http://127.0.0.1:5173,http://localhost:5175,http://127.0.0.1:5175,https://medicine-check-lime.vercel.app"
 
     MAX_UPLOAD_SIZE_MB: int = 10
     UPLOAD_DIR: str = "./uploads"
