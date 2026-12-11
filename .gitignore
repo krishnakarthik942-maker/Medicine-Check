@@ -1,0 +1,61 @@
+# Environment files & secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+*.env.bak
+*.jks
+*.keystore
+*ks_pass*
+*secret*
+
+# SQLite databases, WAL/SHM files, and backups
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.sqlite
+*.sqlite3
+*.db.bak
+**/backups/
+backend_v2/data/*.db*
+backend_v2/data/backups/
+
+# Python virtual environments & caches
+.venv/
+venv/
+env/
+**/.venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+**/.pytest_cache/
+
+# Node & frontend build outputs
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+build/
+**/build/
+frontend/dist/
+.vite/
+
+# Mobile / Android build outputs & local caches
+builds/*.apk
+builds/*.idsig
+mobile-user/android/app/build/
+mobile-admin/android/app/build/
+**/.gradle/
+**/.expo/
+
+# Checkpoints & evidence artifacts (optional local outputs)
+_checkpoints/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
