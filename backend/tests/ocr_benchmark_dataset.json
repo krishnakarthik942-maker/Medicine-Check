@@ -1,0 +1,27 @@
+[
+  {
+    "image_id": "real_001",
+    "path": "uploads/debug/last_upload.jpg",
+    "packaging_type": "blister_strip",
+    "resolution": "190x266",
+    "field_visibility": {
+      "brand_name": "uncertain",
+      "generic_name": "uncertain",
+      "strength": "not_visible",
+      "manufacturer": "not_visible",
+      "batch_number": "not_visible",
+      "mfg_date": "not_visible",
+      "exp_date": "not_visible"
+    },
+    "ground_truth": {
+      "brand_name": null,
+      "generic_name": null,
+      "strength": null,
+      "manufacturer": null,
+      "batch_number": null,
+      "mfg_date": null,
+      "exp_date": null
+    },
+    "notes": "Low-resolution 190x266 thumbnail; no fields are clearly visible with verified ground truth."
+  }
+]
